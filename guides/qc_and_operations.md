@@ -34,11 +34,7 @@ Linear credentials are materialized below Citadel through Jido Integration
 leases and live product/proof commands.
 
 If a live acceptance command exercises Citadel authority for GitHub or Linear,
-prefix that command with:
-
-```bash
-~/scripts/with_bash_secrets
-```
+configure provider credentials first.
 
 ## Tenant, Observability, And Replay
 

@@ -63,7 +63,7 @@ Symptom: lower invocation health is degraded or returning provider errors.
 Commands:
 
 - `mix test test/citadel/observability_contract/operational_signal_test.exs`
-- `~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke`
+- `mix extravaganza.headless.live.smoke`
 
 Expected evidence:
 
@@ -228,7 +228,7 @@ threshold.
 Commands:
 
 - `mix test test/citadel/observability_contract/operational_signal_test.exs`
-- `~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke`
+- `mix extravaganza.headless.live.smoke`
 
 Expected evidence:
 
@@ -244,7 +244,7 @@ Symptom: live provider effect status is unhealthy for a product command.
 
 Commands:
 
-- `~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke`
+- `mix extravaganza.headless.live.smoke`
 
 Expected evidence:
 

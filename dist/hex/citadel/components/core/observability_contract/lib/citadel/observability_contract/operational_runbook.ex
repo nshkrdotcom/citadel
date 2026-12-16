@@ -75,7 +75,7 @@ defmodule Citadel.ObservabilityContract.OperationalRunbook do
       "Lower invocation health is degraded or returning provider errors.",
       [
         "mix test test/citadel/observability_contract/operational_signal_test.exs",
-        "~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke"
+        "mix extravaganza.headless.live.smoke"
       ],
       ["lower invocation signal", "binding descriptor dispatch evidence", "receipt status"],
       "mezzanine-integration-triage"
@@ -184,7 +184,7 @@ defmodule Citadel.ObservabilityContract.OperationalRunbook do
       "Lower provider effects are returning errors above the platform threshold.",
       [
         "mix test test/citadel/observability_contract/operational_signal_test.exs",
-        "~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke"
+        "mix extravaganza.headless.live.smoke"
       ],
       ["lower invocation signal", "live provider effect status", "receipt reduction status"],
       "mezzanine-integration-triage"
@@ -195,7 +195,7 @@ defmodule Citadel.ObservabilityContract.OperationalRunbook do
     entry(
       :live_provider_effect_status,
       "Live provider effect status is unhealthy for a product command.",
-      ["~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke"],
+      ["mix extravaganza.headless.live.smoke"],
       ["live provider effect status", "operator-visible health without AITrace replay"],
       "extravaganza-operator-triage"
     )

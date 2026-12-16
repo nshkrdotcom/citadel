@@ -110,7 +110,7 @@ under the supplied policy facts.
 The cross-stack proof is the StackLab Synapse staged-live receipt:
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 MIX_ENV=test mix stack_lab.synapse.staged_live.v1 --json
 ```
 
@@ -372,18 +372,18 @@ mix hardening.infrastructure_faults
 
 ## Temporal developer environment
 
-Temporal runtime development is managed from `/home/home/p/g/n/mezzanine`
+Temporal runtime development is managed from `mezzanine`
 through the repo-owned `just` workflow. Do not start ad hoc Temporal processes
 or rely on the `temporal` CLI as the implementation runbook.
 
 ## Native Temporal development substrate
 
-Temporal runtime development is managed from `/home/home/p/g/n/mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
+Temporal runtime development is managed from `mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
 
 Use:
 
 ```bash
-cd /home/home/p/g/n/mezzanine
+cd ../mezzanine
 just dev-up
 just dev-status
 just dev-logs
@@ -421,8 +421,7 @@ Operational rules:
   binding refs, authority refs, and manifest refs rather than closed provider
   dispatch maps.
 - Citadel does not own GitHub or Linear live commands. If a governance proof is
-  exercised by a product/lower live command, prefix that command with
-  `~/scripts/with_bash_secrets`.
+  exercised by a product/lower live command, configure provider credentials first.
 - Local development uses `mix deps.get`, `mix ci`, package-local tests, and
   governance/conformance checks.
 - Evidence is emitted through authority contract tests, policy pack tests,

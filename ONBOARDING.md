@@ -16,16 +16,16 @@ raw semantic interpretation, or product UI.
 ## First Task
 
 ```bash
-cd /home/home/p/g/n/citadel
+cd "$(git rev-parse --show-toplevel)"
 mix ci
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 mix gn_ten.plan --repo citadel
 ```
 
 ## Proofs
 
-StackLab owns assembled proof. Use `/home/home/p/g/n/stack_lab/proof_matrix.yml`
-and `/home/home/p/g/n/stack_lab/docs/gn_ten_proof_matrix.md`.
+StackLab owns assembled proof. Use `stack_lab/proof_matrix.yml`
+and `stack_lab/docs/gn_ten_proof_matrix.md`.
 
 ## Common Changes
 

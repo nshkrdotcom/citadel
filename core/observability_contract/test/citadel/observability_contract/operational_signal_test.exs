@@ -171,6 +171,6 @@ defmodule Citadel.ObservabilityContract.OperationalSignalTest do
 
     live_entry = Map.fetch!(entries, :live_provider_effect_status)
 
-    assert "~/scripts/with_bash_secrets mix extravaganza.headless.live.smoke" in live_entry.commands
+    assert "mix extravaganza.headless.live.smoke" in live_entry.commands
   end
 end

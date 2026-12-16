@@ -13,7 +13,7 @@ defmodule Citadel.TestSupport.ToxiproxyHarness do
       else
         raise """
         #{suite_name} requires the verified Citadel toxiproxy harness.
-        Run `dev/docker/toxiproxy/verify.sh` from /home/home/p/g/n/citadel before rerunning.
+        Run `dev/docker/toxiproxy/verify.sh` from the Citadel repository root before rerunning.
         """
       end
     else

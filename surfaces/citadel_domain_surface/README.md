@@ -91,7 +91,7 @@ mix hardening.infrastructure_faults
 
 ## Notes
 
-- The historical standalone repo at `/home/home/p/g/n/jido_domain` remains as
+- The historical standalone repo at `jido_domain` remains as
   reference only.
 - The default welded `citadel` artifact does not absorb this package.
 - This package is intended to be publishable directly if the workspace later

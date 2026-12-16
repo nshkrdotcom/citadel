@@ -17,6 +17,6 @@ fi
 
 export CITADEL_REQUIRE_TOXIPROXY=1
 
-/home/home/p/g/n/citadel/dev/docker/toxiproxy/verify.sh
+"$ROOT/../../dev/docker/toxiproxy/verify.sh"
 
 "${MIX_CMD[@]}" test test/citadel_domain_surface_fault_injection_and_operability_test.exs
